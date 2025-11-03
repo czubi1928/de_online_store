@@ -21,7 +21,7 @@ pytest:
 	docker exec formatter pytest /code/test
 
 type:
-	docker exec formatter mypy --ignore-missing-imports /code
+	docker exec formatter mypy --ignore-missing-imports
 
 lint: 
 	docker exec formatter flake8 /code 

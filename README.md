@@ -1,3 +1,8 @@
+> **Disclaimer:** This repository is a clone of [online_store](https://github.com/josephmachado/online_store.git) and is used only for learning and practice purposes.  
+> The original project and its content belong to the respective author(s).
+
+---
+
 # Data engineering project: data extraction to analysis
 
 For more details read the blog [here](https://www.startdataengineering.com/post/data-engineering-project-e2e/)
